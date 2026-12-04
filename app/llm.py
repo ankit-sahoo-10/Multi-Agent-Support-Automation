@@ -45,12 +45,30 @@ class LLM(Protocol):
     ) -> LLMResult: ...
 
 
+class QuotaExceeded(RuntimeError):
+    """The provider asked us to wait longer than is useful (e.g. a daily quota)."""
+
+
+def _retry_delay(exc: errors.APIError) -> float | None:
+    """Seconds the API asked us to wait (google.rpc.RetryInfo), if any."""
+    details = (exc.details or {}).get("error", {}).get("details", []) if isinstance(exc.details, dict) else []
+    for d in details:
+        if d.get("@type", "").endswith("RetryInfo") and str(d.get("retryDelay", "")).endswith("s"):
+            try:
+                return float(d["retryDelay"][:-1])
+            except ValueError:
+                return None
+    return None
+
+
 def user(text: str) -> types.Content:
     return types.Content(role="user", parts=[types.Part.from_text(text=text)])
 
 
 class GeminiLLM:
     RETRY_STATUS = {429, 500, 502, 503, 504}
+
+    MAX_WAIT = 60.0  # longer waits mean a daily quota; fail instead of hanging
 
     def __init__(self, api_key: str, model: str, max_retries: int = 4):
         self.client = genai.Client(api_key=api_key)
@@ -75,7 +93,10 @@ class GeminiLLM:
             except errors.APIError as exc:
                 if exc.code not in self.RETRY_STATUS or attempt == self.max_retries:
                     raise
-                delay = min(30, 2**attempt + random.random())
+                asked = _retry_delay(exc)
+                if asked is not None and asked > self.MAX_WAIT:
+                    raise QuotaExceeded(f"{self.model}: quota exhausted, retry in {asked:.0f}s") from exc
+                delay = asked if asked is not None else min(30, 2**attempt + random.random())
                 log.warning("gemini %s, retrying in %.1fs", exc.code, delay)
                 await asyncio.sleep(delay)
 
