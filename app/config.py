@@ -8,6 +8,8 @@ from dataclasses import dataclass
 class Settings:
     gemini_api_key: str = os.environ.get("GEMINI_API_KEY", "")
     gemini_model: str = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash")
+    # routing, policy answers and review are simpler jobs for a lighter model
+    gemini_fast_model: str = os.environ.get("GEMINI_FAST_MODEL", "gemini-3.5-flash-lite")
     company_api_url: str = os.environ.get("COMPANY_API_URL", "http://localhost:8001")
     mcp_url: str = os.environ.get("MCP_URL", "http://localhost:8002/mcp")
     redis_url: str = os.environ.get("REDIS_URL", "")
