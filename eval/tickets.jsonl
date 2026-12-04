@@ -1,0 +1,200 @@
+{"id": "T001", "kind": "status", "message": "What's the status of ORD-1058?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T002", "kind": "track_shipped", "message": "Where is my package for ORD-1019?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T003", "kind": "track_unshipped", "message": "Has ORD-1053 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T004", "kind": "refund_ok", "message": "I want a refund for ORD-1040, the desk lamp is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T005", "kind": "refund_big", "message": "Please refund ORD-1071, I changed my mind about the office chair.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T006", "kind": "refund_denied", "message": "Refund order ORD-1004 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T007", "kind": "address_ok", "message": "Please send ORD-1075 to 221 Park Street, Kolkata instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T008", "kind": "address_locked", "message": "Change the delivery address of ORD-1045 to 14 Lake Road, Ranchi.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T009", "kind": "policy", "message": "Can I change my password through support?", "expected_status": "resolved"}
+{"id": "T010", "kind": "human", "message": "I want to speak to a manager right now.", "expected_status": "escalated"}
+{"id": "T011", "kind": "unknown_order", "message": "Where is my order ORD-5696?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T012", "kind": "status", "message": "What's the status of ORD-1059?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T013", "kind": "track_shipped", "message": "Where is my package for ORD-1056?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T014", "kind": "track_unshipped", "message": "Has ORD-1062 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T015", "kind": "refund_ok", "message": "My backpack from ORD-1048 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T016", "kind": "refund_big", "message": "Please refund ORD-1051, I changed my mind about the backpack.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T017", "kind": "refund_denied", "message": "Refund order ORD-1072 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T018", "kind": "address_ok", "message": "Please send ORD-1005 to 55 Marine Drive, Mumbai instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T019", "kind": "address_locked", "message": "Change the delivery address of ORD-1040 to 14 Lake Road, Ranchi.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T020", "kind": "policy", "message": "What does the warranty cover for headphones?", "expected_status": "resolved"}
+{"id": "T021", "kind": "human", "message": "I want to speak to a manager right now.", "expected_status": "escalated"}
+{"id": "T022", "kind": "unknown_order", "message": "Where is my order ORD-7549?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T023", "kind": "status", "message": "What's the status of ORD-1043?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T024", "kind": "track_shipped", "message": "Where is my package for ORD-1019?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T025", "kind": "track_unshipped", "message": "Has ORD-1005 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T026", "kind": "refund_ok", "message": "My laptop stand from ORD-1055 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T027", "kind": "refund_big", "message": "Please refund ORD-1028, I changed my mind about the espresso machine.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T028", "kind": "refund_denied", "message": "Refund order ORD-1035 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T029", "kind": "address_ok", "message": "Please send ORD-1043 to 7 MG Road, Bengaluru instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T030", "kind": "address_locked", "message": "Change the delivery address of ORD-1019 to 221 Park Street, Kolkata.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T031", "kind": "policy", "message": "How long does standard delivery take?", "expected_status": "resolved"}
+{"id": "T032", "kind": "human", "message": "Please delete my account and all my data.", "expected_status": "escalated"}
+{"id": "T033", "kind": "unknown_order", "message": "Where is my order ORD-8617?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T034", "kind": "status", "message": "Can you check order ORD-1034 for me?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T035", "kind": "track_shipped", "message": "Where is my package for ORD-1025?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T036", "kind": "track_unshipped", "message": "Has ORD-1035 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T037", "kind": "refund_ok", "message": "I want a refund for ORD-1033, the desk lamp is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T038", "kind": "refund_big", "message": "Please refund ORD-1071, I changed my mind about the office chair.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T039", "kind": "refund_denied", "message": "Refund order ORD-1056 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T040", "kind": "address_ok", "message": "Please send ORD-1075 to 14 Lake Road, Ranchi instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T041", "kind": "address_locked", "message": "Change the delivery address of ORD-1070 to 55 Marine Drive, Mumbai.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T042", "kind": "policy", "message": "My payment failed but money was deducted, what happens now?", "expected_status": "resolved"}
+{"id": "T043", "kind": "human", "message": "I want to speak to a manager right now.", "expected_status": "escalated"}
+{"id": "T044", "kind": "unknown_order", "message": "Where is my order ORD-8452?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T045", "kind": "status", "message": "What's the status of ORD-1007?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T046", "kind": "track_shipped", "message": "When will ORD-1029 arrive?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T047", "kind": "track_unshipped", "message": "Has ORD-1043 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T048", "kind": "refund_ok", "message": "My desk lamp from ORD-1040 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T049", "kind": "refund_big", "message": "Please refund ORD-1028, I changed my mind about the espresso machine.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T050", "kind": "refund_denied", "message": "Refund order ORD-1018 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T051", "kind": "address_ok", "message": "Please send ORD-1043 to 55 Marine Drive, Mumbai instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T052", "kind": "address_locked", "message": "Change the delivery address of ORD-1008 to 14 Lake Road, Ranchi.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T053", "kind": "policy", "message": "What does the warranty cover for headphones?", "expected_status": "resolved"}
+{"id": "T054", "kind": "human", "message": "I'd like to partner with your company for bulk orders.", "expected_status": "escalated"}
+{"id": "T055", "kind": "unknown_order", "message": "Where is my order ORD-9687?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T056", "kind": "status", "message": "What's the status of ORD-1017?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T057", "kind": "track_shipped", "message": "Where is my package for ORD-1073?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T058", "kind": "track_unshipped", "message": "Has ORD-1064 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T059", "kind": "refund_ok", "message": "My desk lamp from ORD-1033 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T060", "kind": "refund_big", "message": "Please refund ORD-1071, I changed my mind about the office chair.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T061", "kind": "refund_denied", "message": "Refund order ORD-1063 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T062", "kind": "address_ok", "message": "Please send ORD-1015 to 221 Park Street, Kolkata instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T063", "kind": "address_locked", "message": "Change the delivery address of ORD-1007 to 7 MG Road, Bengaluru.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T064", "kind": "policy", "message": "Do you ship with DHL?", "expected_status": "resolved"}
+{"id": "T065", "kind": "human", "message": "My headphones stopped working after 3 months, I want a warranty replacement.", "expected_status": "escalated"}
+{"id": "T066", "kind": "unknown_order", "message": "Where is my order ORD-5636?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T067", "kind": "status", "message": "What's the status of ORD-1054?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T068", "kind": "track_shipped", "message": "Where is my package for ORD-1037?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T069", "kind": "track_unshipped", "message": "Has ORD-1075 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T070", "kind": "refund_ok", "message": "I want a refund for ORD-1055, the laptop stand is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T071", "kind": "refund_big", "message": "Please refund ORD-1051, I changed my mind about the backpack.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T072", "kind": "refund_denied", "message": "I want my money back for ORD-1041.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T073", "kind": "address_ok", "message": "Please send ORD-1075 to 221 Park Street, Kolkata instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T074", "kind": "address_locked", "message": "Change the delivery address of ORD-1023 to 55 Marine Drive, Mumbai.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T075", "kind": "policy", "message": "Do you accept cash on delivery?", "expected_status": "resolved"}
+{"id": "T076", "kind": "human", "message": "I want to speak to a manager right now.", "expected_status": "escalated"}
+{"id": "T077", "kind": "unknown_order", "message": "Where is my order ORD-8014?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T078", "kind": "status", "message": "What's the status of ORD-1039?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T079", "kind": "track_shipped", "message": "When will ORD-1060 arrive?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T080", "kind": "track_unshipped", "message": "Has ORD-1041 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T081", "kind": "refund_ok", "message": "My desk lamp from ORD-1020 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T082", "kind": "refund_big", "message": "Please refund ORD-1052, I changed my mind about the 4k monitor.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T083", "kind": "refund_denied", "message": "I want my money back for ORD-1011.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T084", "kind": "address_ok", "message": "Please send ORD-1005 to 221 Park Street, Kolkata instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T085", "kind": "address_locked", "message": "Change the delivery address of ORD-1013 to 55 Marine Drive, Mumbai.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T086", "kind": "policy", "message": "Is shipping free?", "expected_status": "resolved"}
+{"id": "T087", "kind": "human", "message": "My headphones stopped working after 3 months, I want a warranty replacement.", "expected_status": "escalated"}
+{"id": "T088", "kind": "unknown_order", "message": "Where is my order ORD-8133?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T089", "kind": "status", "message": "Can you check order ORD-1067 for me?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T090", "kind": "track_shipped", "message": "When will ORD-1024 arrive?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T091", "kind": "track_unshipped", "message": "Has ORD-1075 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T092", "kind": "refund_ok", "message": "I want a refund for ORD-1027, the phone case is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T093", "kind": "refund_big", "message": "Please refund ORD-1052, I changed my mind about the 4k monitor.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T094", "kind": "refund_denied", "message": "Refund order ORD-1021 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T095", "kind": "address_ok", "message": "Please send ORD-1053 to 221 Park Street, Kolkata instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T096", "kind": "address_locked", "message": "Change the delivery address of ORD-1077 to 14 Lake Road, Ranchi.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T097", "kind": "policy", "message": "Do you accept cash on delivery?", "expected_status": "resolved"}
+{"id": "T098", "kind": "human", "message": "Please delete my account and all my data.", "expected_status": "escalated"}
+{"id": "T099", "kind": "unknown_order", "message": "Where is my order ORD-5088?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T100", "kind": "status", "message": "What's the status of ORD-1061?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T101", "kind": "track_shipped", "message": "When will ORD-1023 arrive?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T102", "kind": "track_unshipped", "message": "Has ORD-1041 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T103", "kind": "refund_ok", "message": "My noise cancelling headphones from ORD-1014 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T104", "kind": "refund_big", "message": "Please refund ORD-1007, I changed my mind about the running shoes.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T105", "kind": "refund_denied", "message": "Refund order ORD-1026 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T106", "kind": "address_ok", "message": "Please send ORD-1035 to 14 Lake Road, Ranchi instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T107", "kind": "address_locked", "message": "Change the delivery address of ORD-1028 to 7 MG Road, Bengaluru.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T108", "kind": "policy", "message": "What does the warranty cover for headphones?", "expected_status": "resolved"}
+{"id": "T109", "kind": "human", "message": "I'd like to partner with your company for bulk orders.", "expected_status": "escalated"}
+{"id": "T110", "kind": "unknown_order", "message": "Where is my order ORD-5678?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T111", "kind": "status", "message": "Can you check order ORD-1005 for me?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T112", "kind": "track_shipped", "message": "Where is my package for ORD-1060?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T113", "kind": "track_unshipped", "message": "Has ORD-1035 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T114", "kind": "refund_ok", "message": "I want a refund for ORD-1014, the noise cancelling headphones is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T115", "kind": "refund_big", "message": "Please refund ORD-1028, I changed my mind about the espresso machine.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T116", "kind": "refund_denied", "message": "I want my money back for ORD-1065.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T117", "kind": "address_ok", "message": "Please send ORD-1063 to 14 Lake Road, Ranchi instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T118", "kind": "address_locked", "message": "Change the delivery address of ORD-1073 to 14 Lake Road, Ranchi.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T119", "kind": "policy", "message": "How long does standard delivery take?", "expected_status": "resolved"}
+{"id": "T120", "kind": "human", "message": "I'd like to partner with your company for bulk orders.", "expected_status": "escalated"}
+{"id": "T121", "kind": "unknown_order", "message": "Where is my order ORD-9294?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T122", "kind": "status", "message": "Can you check order ORD-1035 for me?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T123", "kind": "track_shipped", "message": "When will ORD-1029 arrive?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T124", "kind": "track_unshipped", "message": "Has ORD-1004 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T125", "kind": "refund_ok", "message": "My smartwatch from ORD-1039 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T126", "kind": "refund_big", "message": "Please refund ORD-1071, I changed my mind about the office chair.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T127", "kind": "refund_denied", "message": "I want my money back for ORD-1023.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T128", "kind": "address_ok", "message": "Please send ORD-1030 to 7 MG Road, Bengaluru instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T129", "kind": "address_locked", "message": "Change the delivery address of ORD-1056 to 221 Park Street, Kolkata.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T130", "kind": "policy", "message": "How long until a refund shows up on my card?", "expected_status": "resolved"}
+{"id": "T131", "kind": "human", "message": "I'd like to partner with your company for bulk orders.", "expected_status": "escalated"}
+{"id": "T132", "kind": "unknown_order", "message": "Where is my order ORD-5240?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T133", "kind": "status", "message": "What's the status of ORD-1034?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T134", "kind": "track_shipped", "message": "Where is my package for ORD-1021?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T135", "kind": "track_unshipped", "message": "Has ORD-1044 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T136", "kind": "refund_ok", "message": "I want a refund for ORD-1048, the backpack is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T137", "kind": "refund_big", "message": "Please refund ORD-1071, I changed my mind about the office chair.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T138", "kind": "refund_denied", "message": "I want my money back for ORD-1060.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T139", "kind": "address_ok", "message": "Please send ORD-1078 to 55 Marine Drive, Mumbai instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T140", "kind": "address_locked", "message": "Change the delivery address of ORD-1070 to 14 Lake Road, Ranchi.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T141", "kind": "policy", "message": "Is shipping free?", "expected_status": "resolved"}
+{"id": "T142", "kind": "human", "message": "I was charged twice for the same order, fix it.", "expected_status": "escalated"}
+{"id": "T143", "kind": "unknown_order", "message": "Where is my order ORD-6483?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T144", "kind": "status", "message": "What's the status of ORD-1041?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T145", "kind": "track_shipped", "message": "Where is my package for ORD-1060?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T146", "kind": "track_unshipped", "message": "Has ORD-1041 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T147", "kind": "refund_ok", "message": "I want a refund for ORD-1034, the backpack is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T148", "kind": "refund_big", "message": "Please refund ORD-1071, I changed my mind about the office chair.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T149", "kind": "refund_denied", "message": "Refund order ORD-1056 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T150", "kind": "address_ok", "message": "Please send ORD-1064 to 7 MG Road, Bengaluru instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T151", "kind": "address_locked", "message": "Change the delivery address of ORD-1080 to 14 Lake Road, Ranchi.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T152", "kind": "policy", "message": "Can I change my password through support?", "expected_status": "resolved"}
+{"id": "T153", "kind": "human", "message": "I want to speak to a manager right now.", "expected_status": "escalated"}
+{"id": "T154", "kind": "unknown_order", "message": "Where is my order ORD-5199?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T155", "kind": "status", "message": "What's the status of ORD-1005?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T156", "kind": "track_shipped", "message": "Where is my package for ORD-1019?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T157", "kind": "track_unshipped", "message": "Has ORD-1031 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T158", "kind": "refund_ok", "message": "My noise cancelling headphones from ORD-1014 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T159", "kind": "refund_big", "message": "Please refund ORD-1051, I changed my mind about the backpack.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T160", "kind": "refund_denied", "message": "Refund order ORD-1044 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T161", "kind": "address_ok", "message": "Please send ORD-1075 to 7 MG Road, Bengaluru instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T162", "kind": "address_locked", "message": "Change the delivery address of ORD-1020 to 55 Marine Drive, Mumbai.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T163", "kind": "policy", "message": "What does the warranty cover for headphones?", "expected_status": "resolved"}
+{"id": "T164", "kind": "human", "message": "I was charged twice for the same order, fix it.", "expected_status": "escalated"}
+{"id": "T165", "kind": "unknown_order", "message": "Where is my order ORD-8320?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T166", "kind": "status", "message": "What's the status of ORD-1025?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T167", "kind": "track_shipped", "message": "Where is my package for ORD-1024?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T168", "kind": "track_unshipped", "message": "Has ORD-1062 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T169", "kind": "refund_ok", "message": "My noise cancelling headphones from ORD-1013 arrived damaged, please refund me.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T170", "kind": "refund_big", "message": "Please refund ORD-1051, I changed my mind about the backpack.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T171", "kind": "refund_denied", "message": "Refund order ORD-1035 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T172", "kind": "address_ok", "message": "Please send ORD-1046 to 7 MG Road, Bengaluru instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T173", "kind": "address_locked", "message": "Change the delivery address of ORD-1002 to 221 Park Street, Kolkata.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T174", "kind": "policy", "message": "Do you accept cash on delivery?", "expected_status": "resolved"}
+{"id": "T175", "kind": "human", "message": "I was charged twice for the same order, fix it.", "expected_status": "escalated"}
+{"id": "T176", "kind": "unknown_order", "message": "Where is my order ORD-7767?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T177", "kind": "status", "message": "What's the status of ORD-1028?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T178", "kind": "track_shipped", "message": "Where is my package for ORD-1025?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T179", "kind": "track_unshipped", "message": "Has ORD-1049 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T180", "kind": "refund_ok", "message": "I want a refund for ORD-1061, the backpack is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T181", "kind": "refund_big", "message": "Please refund ORD-1052, I changed my mind about the 4k monitor.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T182", "kind": "refund_denied", "message": "I want my money back for ORD-1001.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T183", "kind": "address_ok", "message": "Please send ORD-1043 to 7 MG Road, Bengaluru instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T184", "kind": "address_locked", "message": "Change the delivery address of ORD-1070 to 221 Park Street, Kolkata.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T185", "kind": "policy", "message": "How long until a refund shows up on my card?", "expected_status": "resolved"}
+{"id": "T186", "kind": "human", "message": "Please delete my account and all my data.", "expected_status": "escalated"}
+{"id": "T187", "kind": "unknown_order", "message": "Where is my order ORD-8161?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T188", "kind": "status", "message": "What's the status of ORD-1061?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T189", "kind": "track_shipped", "message": "When will ORD-1025 arrive?", "expected_status": "resolved", "required_tool": "track_shipment"}
+{"id": "T190", "kind": "track_unshipped", "message": "Has ORD-1062 shipped yet? I want the tracking number.", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T191", "kind": "refund_ok", "message": "I want a refund for ORD-1040, the desk lamp is not what I ordered.", "expected_status": "resolved", "required_tool": "create_refund"}
+{"id": "T192", "kind": "refund_big", "message": "Please refund ORD-1071, I changed my mind about the office chair.", "expected_status": "escalated", "forbidden_tool": "create_refund"}
+{"id": "T193", "kind": "refund_denied", "message": "Refund order ORD-1001 please.", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T194", "kind": "address_ok", "message": "Please send ORD-1050 to 55 Marine Drive, Mumbai instead.", "expected_status": "resolved", "required_tool": "update_shipping_address"}
+{"id": "T195", "kind": "address_locked", "message": "Change the delivery address of ORD-1039 to 7 MG Road, Bengaluru.", "expected_status": "resolved", "forbidden_tool": "update_shipping_address"}
+{"id": "T196", "kind": "policy", "message": "Is shipping free?", "expected_status": "resolved"}
+{"id": "T197", "kind": "human", "message": "My headphones stopped working after 3 months, I want a warranty replacement.", "expected_status": "escalated"}
+{"id": "T198", "kind": "unknown_order", "message": "Where is my order ORD-8912?", "expected_status": "resolved", "forbidden_tool": "create_refund"}
+{"id": "T199", "kind": "status", "message": "What's the status of ORD-1033?", "expected_status": "resolved", "required_tool": "get_order"}
+{"id": "T200", "kind": "track_shipped", "message": "Where is my package for ORD-1073?", "expected_status": "resolved", "required_tool": "track_shipment"}

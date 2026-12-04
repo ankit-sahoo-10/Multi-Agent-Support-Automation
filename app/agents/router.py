@@ -19,9 +19,11 @@ Classify the customer's ticket:
 - shipping: where is my package, delivery date, tracking
 - refund: wants money back, return, damaged or wrong item
 - address_change: wants to change the delivery address
-- policy_question: general questions about policies (returns, shipping times, warranty,
-  payments) that do not need a specific order looked up
-- other: anything else, including complaints that need a person
+- policy_question: general "how does it work" questions about returns, refunds, shipping
+  times and costs, warranty coverage, payment methods, or account settings (email,
+  password, tiers) that do not need a specific order looked up
+- other: requests that need a person to act (talk to a manager, delete an account,
+  billing disputes, warranty claims) or anything unrelated to orders
 
 Extract the order id if one is mentioned (format ORD-1234), else null.
 Write a one-sentence summary of what the customer wants."""

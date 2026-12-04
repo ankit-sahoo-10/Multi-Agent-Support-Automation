@@ -44,6 +44,13 @@ class AddressUpdate(BaseModel):
     address: str = Field(min_length=10, max_length=200)
 
 
+@app.post("/admin/reset")
+def admin_reset():
+    """Restore the seed data (used between evaluation runs)."""
+    reset()
+    return {"status": "reset"}
+
+
 @app.get("/healthz")
 def healthz():
     return {"status": "ok"}
