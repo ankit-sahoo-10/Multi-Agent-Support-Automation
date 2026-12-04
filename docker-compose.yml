@@ -1,0 +1,62 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      MCP_URL: http://mcp:8002/mcp
+      REDIS_URL: redis://redis:6379/0
+      DATABASE_URL: postgresql://support:support@postgres:5432/support
+    depends_on:
+      mcp:
+        condition: service_started
+      redis:
+        condition: service_healthy
+      postgres:
+        condition: service_healthy
+
+  # MCP server: typed tools over the company API
+  mcp:
+    build: .
+    command: ["python", "-m", "mcp_server.server"]
+    environment:
+      COMPANY_API_URL: http://company-api:8001
+      MCP_HOST: 0.0.0.0
+      MCP_PORT: "8002"
+    depends_on:
+      - company-api
+
+  # Mock internal company API (orders, shipments, refunds)
+  company-api:
+    build: .
+    command: ["uvicorn", "company_api.main:app", "--host", "0.0.0.0", "--port", "8001"]
+    ports:
+      - "127.0.0.1:8001:8001"
+
+  redis:
+    image: redis:8-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 2s
+      retries: 15
+
+  postgres:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_USER: support
+      POSTGRES_PASSWORD: support
+      POSTGRES_DB: support
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "support"]
+      interval: 2s
+      retries: 20
+
+volumes:
+  pg-data:
