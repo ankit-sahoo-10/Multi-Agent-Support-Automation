@@ -8,6 +8,7 @@ import redis.asyncio as aioredis
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel, Field
 
+from app.audit import AuditLog
 from app.config import settings
 from app.llm import GeminiLLM, QuotaExceeded
 from app.memory import InMemoryMemory, RedisMemory, format_history
@@ -24,6 +25,7 @@ async def lifespan(app: FastAPI):
     app.state.orchestrator = None
     redis_client = aioredis.from_url(settings.redis_url, decode_responses=True) if settings.redis_url else None
     app.state.memory = RedisMemory(redis_client) if redis_client else InMemoryMemory()
+    app.state.audit = await AuditLog.connect(settings.database_url) if settings.database_url else None
     if settings.gemini_api_key:
         app.state.orchestrator = Orchestrator(
             GeminiLLM(settings.gemini_api_key, settings.gemini_model),
@@ -34,6 +36,8 @@ async def lifespan(app: FastAPI):
     yield
     if redis_client:
         await redis_client.aclose()
+    if app.state.audit:
+        await app.state.audit.close()
 
 
 app = FastAPI(title="Multi-Agent Support Automation", lifespan=lifespan)
@@ -59,4 +63,27 @@ async def create_ticket(ticket: TicketIn):
 
     await memory.append(session_id, "customer", ticket.message)
     await memory.append(session_id, "agent", result.reply)
-    return {"session_id": session_id, **result.to_dict()}
+    data = result.to_dict()
+    if app.state.audit:
+        await app.state.audit.record(ticket.message, session_id, data)
+    return {"session_id": session_id, **data}
+
+
+def _audit() -> AuditLog:
+    if app.state.audit is None:
+        raise HTTPException(503, "DATABASE_URL is not configured")
+    return app.state.audit
+
+
+@app.get("/tickets/{ticket_id}")
+async def get_ticket(ticket_id: str):
+    row = await _audit().ticket(ticket_id)
+    if row is None:
+        raise HTTPException(404, "ticket not found")
+    return row
+
+
+@app.get("/escalations")
+async def list_escalations(limit: int = 50):
+    """Queue of tickets waiting for a human agent."""
+    return await _audit().escalations(min(max(limit, 1), 200))
