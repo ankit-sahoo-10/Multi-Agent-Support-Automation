@@ -37,7 +37,3 @@ async def test_invalid_arguments_are_rejected(server):
         bad = await client.call_tool("get_order", {"order_id": "1001"})
     assert bad.is_error
 
-
-@pytest.fixture
-def anyio_backend():
-    return "asyncio"
